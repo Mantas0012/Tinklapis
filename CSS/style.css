@@ -1,0 +1,49 @@
+
+body {
+    margin-left: 25px;
+}
+.galerija {
+    display: flex;
+    gap: 0px;
+    width: 2000px;
+    margin-top: 75px;
+}
+
+.galerija figure {
+    margin 0;
+    
+
+
+}
+
+.galerija img {
+  width: 30rem;
+  height: 25rem;
+  margin: -35px;
+  
+
+}
+
+figcaption {
+  margin-top: 6px;
+}
+
+table,th,td {
+    border: 1px solid rgb(173, 173, 138);
+    border-collapse: collapse;
+    width: 1460px;
+    height: 40px;
+    
+
+}
+
+
+th {
+    text-align: left;
+    width: 70%;;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 5px;
+}
